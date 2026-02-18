@@ -1,0 +1,1 @@
+web: ./upi-insights --server

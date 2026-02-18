@@ -1,0 +1,11 @@
+[phases.setup]
+nixPkgs = ['go_1_21']
+
+[phases.build]
+cmds = ['go build -o upi-insights .']
+
+[start]
+cmd = './upi-insights --server'
+
+[variables]
+PORT = '8080'
